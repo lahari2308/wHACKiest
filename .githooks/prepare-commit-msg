@@ -1,0 +1,3 @@
+#!/bin/sh
+python classifier.py --hook "$1"
+exit $?

@@ -1,0 +1,30 @@
+{
+    "project_name": "wHACKIEST REPOSITORY ANALYZER / wHACKIEST AUTOMATIC COMMIT AI",
+    "purpose": "An AI-powered developer tool that analyzes staged Git changes to automatically classify and generate meaningful commit messages using the Gemini API, and scans repository files to generate structured project analysis JSON data.",
+    "category": "Developer Tool",
+    "languages": [
+        "Python"
+    ],
+    "technologies": [
+        "Gemini API",
+        "Git",
+        "Google GenAI SDK"
+    ],
+    "features": [
+        "Retrieve staged Git changes via subprocess",
+        "Classify code changes into specific categories using Gemini AI",
+        "Provide an interactive CLI interface to review, approve, edit, or reject AI-generated commit messages",
+        "Support automated Git hook integration",
+        "Scan and read repository files while respecting ignored directories/files",
+        "Analyze project repositories to output structured JSON analyses"
+    ],
+    "target_users": "Developers",
+    "dependencies": [
+        "google-genai",
+        "python-dotenv"
+    ],
+    "installation_requirements": [
+        "Python",
+        "Gemini API key configured in a .env file"
+    ]
+}
