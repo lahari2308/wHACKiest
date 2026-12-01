@@ -1,51 +1,48 @@
-# wHACKIEST REPOSITORY ANALYZER / wHACKIEST AUTOMATIC COMMIT AI
+# wHACKIEST Commit AI & README Generator
 
-An AI-powered developer tool designed to streamline version control and repository documentation by leveraging the Gemini API. It automatically classifies staged Git changes to generate meaningful commit messages and scans repository files to produce structured project analysis data.
+wHACKIEST Commit AI & README Generator is a developer tool powered by the Google GenAI SDK that automates your Git workflow and documentation process. It analyzes your staged changes using Gemini AI, classifies them into expressive categories, generates meaningful commit messages with an interactive review workflow, and automatically generates comprehensive project documentation.
 
 ## Features
 
-- **Automated Commit Generation**: Retrieves staged Git changes via subprocess and uses Gemini AI to classify and generate contextual commit messages.
-- **Interactive CLI Interface**: Review, approve, edit, or reject AI-generated commit messages before applying them.
-- **Git Hook Integration**: Supports automated integration into your Git workflow.
-- **Repository Scanning**: Recursively scans and reads repository files while intelligently respecting ignored directories and files.
-- **Structured Project Analysis**: Analyzes entire project repositories to output comprehensive structured JSON data.
+- **AI-Powered Commit Analysis**: Examines staged Git changes to understand code modifications.
+- **Custom Commit Classification**: Categorizes your work into distinct tags: `whack`, `unbreak`, `polish`, `brainwave`, `experiment`, `blueprint`, `scribble`, `tune`, and `checkpoint`.
+- **Intelligent Message Generation**: Produces concise, context-aware commit descriptions.
+- **Interactive Review Workflow**: Review, edit, and approve AI-generated commit messages before applying them.
+- **Git Hook Integration**: Streamline your version control pipeline with automated Git hooks.
+- **Repository Scanning**: Reads project contents and structure to perform deep code analysis.
+- **Automated README Generation**: Leverages Gemini AI to build personalized, project-specific README files based on your repository contents.
 
 ## Technologies & Languages
 
 - **Language**: Python
-- **AI & SDK**: Gemini API, Google GenAI SDK
+- **AI/ML SDK**: Google GenAI SDK
 - **Version Control**: Git
+- **Configuration**: Python Dotenv
 
 ## Installation
 
-### Prerequisites
-
-- Python installed on your system.
-- A valid Gemini API key.
-
-### Setup Instructions
+Ensure you have Python 3 and Git installed on your system before proceeding.
 
 1. Clone the repository and navigate to the project directory.
 2. Install the required dependencies:
    ```bash
    pip install google-genai python-dotenv
    ```
-3. Configure your Gemini API key by creating a `.env` file in the root directory of the project and adding your credentials:
+3. Configure your environment variables by creating a `.env` file in the root directory and adding your Gemini API key:
    ```env
-   GEMINI_API_KEY=your_actual_api_key_here
+   GEMINI_API_KEY=your_gemini_api_key_here
    ```
 
 ## Usage
 
-### Generating Automatic Commits
+### Generating Commits
 
 1. Stage your changes using Git:
    ```bash
-   git add <your-files>
+   git add .
    ```
-2. Run the tool to analyze staged changes and generate a commit message.
-3. Use the interactive CLI prompts to review, edit, approve, or reject the AI-generated message.
+2. Run the tool to analyze your staged changes, classify the work, and prompt you with an interactive review workflow to approve or edit the generated commit message.
 
-### Analyzing a Repository
+### Generating Documentation
 
-Execute the repository scanning module to read project files and export structured JSON analysis data regarding your codebase.
+Run the README generator component to scan your repository contents and automatically produce a personalized, AI-driven `README.md` for your project.
